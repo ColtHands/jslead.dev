@@ -1,5 +1,5 @@
 ---
-title: The curious case of Agents in AI, how to Auto GPT
+title: '[outdated] The curious case of Agents in AI, how to Auto GPT'
 createdAt: 04.17.2023
 ---
 

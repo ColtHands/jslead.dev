@@ -4,8 +4,10 @@ import { SitemapStream, streamToPromise } from 'sitemap'
 export default defineEventHandler(async (event) => {
     const docs = await serverQueryContent(event).find()
     const sitemap = new SitemapStream({
-        hostname: 'https://colthands.dev'
+        hostname: 'https://jslead.dev'
     })
+
+    sitemap.write({ url: '/', changefreq: 'monthly' })
 
     for(const doc of docs) {
         sitemap.write({

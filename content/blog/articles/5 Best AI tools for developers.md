@@ -1,5 +1,5 @@
 ---
-title: 5 Best AI tools for developers
+title: '[outdated] 5 Best AI tools for developers'
 createdAt: 06.24.2023
 ---
 
